@@ -1,16 +1,15 @@
-## Hi there 👋
+<div align="center">
+  <img src="./davgatik-redirect-banner.svg" alt="Hey, I've moved! Visit my new GitHub profile at @dvdgatik." width="100%">
+</div>
 
-<!--
-**davgatik/davgatik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br>
 
-Here are some ideas to get you started:
+## Hey! This is my new profile
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+This account is no longer active. I've moved to **[@dvdgatik](https://github.com/dvdgatik)**, where you'll find my latest projects and updates.
+
+<div align="center">
+
+[![Visit my new GitHub profile](https://img.shields.io/badge/Visit_my_new_profile-@dvdgatik-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dvdgatik)
+
+</div>
